@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>DockControl</AssemblyName>
+    <RootNamespace>MindFusion.UI.Wpf.Samples.CS.DockControl</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MindFusion.Pack.Wpf" Version="2026.1.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\bookclosed.png" />
+    <Resource Include="Resources\bookopen.png" />
+    <Resource Include="Resources\topic.png" />
+    <Resource Include="Resources\BringForwardHS.png" />
+    <Resource Include="Resources\BringToFrontHS.png" />
+    <Resource Include="Resources\CopyHS.png" />
+    <Resource Include="Resources\CutHS.png" />
+    <Resource Include="Resources\DeleteHS.png" />
+    <Resource Include="Resources\DocumentHS.png" />
+    <Resource Include="Resources\Edit_RedoHS.png" />
+    <Resource Include="Resources\Edit_UndoHS.png" />
+    <Resource Include="Resources\Help.png" />
+    <Resource Include="Resources\InsertPictureHS.png" />
+    <Resource Include="Resources\LineColorHS.png" />
+    <Resource Include="Resources\openHS.png" />
+    <Resource Include="Resources\PasteHS.png" />
+    <Resource Include="Resources\pic01.png" />
+    <Resource Include="Resources\pic02.png" />
+    <Resource Include="Resources\pic03.png" />
+    <Resource Include="Resources\PrintHS.png" />
+    <Resource Include="Resources\PrintPreviewHS.png" />
+    <Resource Include="Resources\saveHS.png" />
+    <Resource Include="Resources\SendBackwardHS.png" />
+    <Resource Include="Resources\SendToBackHS.png" />
+    <Resource Include="Resources\MergeHS.png" />
+    <Resource Include="Resources\AlignTableCellMiddleCenterHS.png" />
+    <Resource Include="Resources\property.png" />
+    <Resource Include="Resources\logo.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Resources\CommentHS.png" />
+    <Resource Include="Resources\backImage.png" />
+    <Resource Include="Resources\SortHS.png" />
+    <Resource Include="MindFusion.UI.ico" />
+  </ItemGroup>
+</Project>

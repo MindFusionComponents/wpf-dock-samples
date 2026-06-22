@@ -1,0 +1,55 @@
+﻿<Window x:Class="MindFusion.UI.Wpf.Samples.CS.DockControl.Window1"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:ui="clr-namespace:MindFusion.UI.Wpf;assembly=MindFusion.UI.Wpf"
+    xmlns:common="clr-namespace:MindFusion.UI.Wpf;assembly=MindFusion.Common.Wpf"
+    Title="MindFusion.UI.Wpf Sample: DockControl" Height="768" Width="1024" Icon="/DockControl;component/MindFusion.UI.ico">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="20"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        
+        
+        <Menu>
+            <MenuItem Header="File">
+                <MenuItem x:Name="save" Header="Save Layout" Click="MenuItem_Click" />
+                <MenuItem x:Name="load" Header="Load Layout" Click="MenuItem_Click"/>
+                <MenuItem x:Name="close"  Header="Close" Click="MenuItem_Click"/>
+            </MenuItem>
+            <MenuItem Header="Windows">
+                <MenuItem x:Name="tabbedDocumentMenuItem" Header="Tabbed Document" Click="MenuItem_Click" />
+                <MenuItem x:Name="propertiesMenuItem" Header="Properties" Click="MenuItem_Click"/>
+                <MenuItem x:Name="solutionExplorerMenuItem"  Header="Solution Explorer" Click="MenuItem_Click"/>
+                <MenuItem x:Name="toolboxMenuItem" Header="Toolbox" Click="MenuItem_Click"/>
+                <MenuItem x:Name="pendingCheckinsMenuItem"  Header="Pending Checkins" Click="MenuItem_Click"/>
+                <MenuItem x:Name="errorListMenuItem" Header="Error List" Click="MenuItem_Click"/>
+                <MenuItem x:Name="findSymbolResultsMenuItem"  Header="Find Symbol Results" Click="MenuItem_Click"/>
+            </MenuItem>
+        </Menu>
+        
+        
+        <ui:DockControl x:Name="dockControl" Grid.Row="1">
+            <ui:DockWindow Dock="Bottom" DockSize="250,250">
+                <ui:DockItem x:Name="errorList" Header="Error List" Id="ErrorList" Icon="/DockControl;component/Resources/AlignTableCellMiddleCenterHS.png" />
+                <ui:DockItem x:Name="pendingCheckins" Header="Pending Checkins" Id="PendingCheckins" Icon="/DockControl;component/Resources/CommentHS.png" />
+            </ui:DockWindow>
+            <ui:DockWindow>
+                <ui:DockItem x:Name="properties" Header="Properties" Id="Properties" Icon="/DockControl;component/Resources/property.png" />
+                <ui:DockItem x:Name="solutionExplorer" Header="Solution Explorer" Id="SolutionExplorer" Icon="/DockControl;component/Resources/PrintPreviewHS.png" />
+            </ui:DockWindow>
+            <ui:TabbedDocument>
+                <ui:DockItem x:Name="tabbedDocument" Header="Tabbed Document" Id="TabbedDocument" Icon="/DockControl;component/Resources/DocumentHS.png" />
+            </ui:TabbedDocument>            
+            <ui:DockContainer Dock="Right" Orientation="Vertical">
+                <ui:DockWindow DockSize="250,250">
+                    <ui:DockItem x:Name="toolbox" Header="Toolbox" Id="Toolbox" Icon="/DockControl;component/Resources/AlignTableCellMiddleCenterHS.png" />
+                </ui:DockWindow>
+                <ui:DockWindow DockSize="250,250">
+                    <ui:DockItem x:Name="findSymbolResults" Header="Find Symbol Results" Id="FindSymbolResults" Icon="/DockControl;component/Resources/AlignTableCellMiddleCenterHS.png" />
+                </ui:DockWindow>
+            </ui:DockContainer>          
+        </ui:DockControl>
+    </Grid>
+  
+</Window>
