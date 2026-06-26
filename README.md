@@ -23,6 +23,7 @@ All sample projects in this repository are pre-configured to reference the offic
 This repository includes specialized docking window layouts:
 
 *   🖥️ **DockControl Main Demo** — Demonstrates a complete, interactive Visual Studio-style IDE shell, featuring split panel layouts, auto-hide sidebars, detached floating windows, tabbed document groups, and dynamic workspace configuration.
+*   🖥️ **Business Dashboard** — An interactive executive dashboard featuring a spreadsheet, scheduler, flow diagram and a map, all nested into tabbed containers and dockable windows.
 
 ---
 

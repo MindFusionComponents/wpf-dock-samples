@@ -1,0 +1,81 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\BusinessDashboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35F0B237-DF40-32B1-60E4-B91EFE56A2B0}|BusinessDashboard\\BusinessDashboard.csproj|c:\\users\\user\\source\\repos\\businessdashboard\\businessdashboard\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F0B237-DF40-32B1-60E4-B91EFE56A2B0}|BusinessDashboard\\BusinessDashboard.csproj|solutionrelative:businessdashboard\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F0B237-DF40-32B1-60E4-B91EFE56A2B0}|BusinessDashboard\\BusinessDashboard.csproj|c:\\users\\user\\source\\repos\\businessdashboard\\businessdashboard\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{35F0B237-DF40-32B1-60E4-B91EFE56A2B0}|BusinessDashboard\\BusinessDashboard.csproj|solutionrelative:businessdashboard\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:157:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BusinessDashboard\\BusinessDashboard\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BusinessDashboard\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BusinessDashboard\\BusinessDashboard\\MainWindow.xaml",
+              "RelativeToolTip": "BusinessDashboard\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-24T10:31:38.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BusinessDashboard\\BusinessDashboard\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BusinessDashboard\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BusinessDashboard\\BusinessDashboard\\MainWindow.xaml.cs",
+              "RelativeToolTip": "BusinessDashboard\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T10:31:38.487Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
